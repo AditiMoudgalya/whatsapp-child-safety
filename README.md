@@ -5,7 +5,7 @@
 
 **Concept & Prototype by Aditi Moudgalya**
 
-This is a readme document & a mini PRD.
+This document serves as both a README and a concise Product Requirements Document (PRD)
 
 ---
 
