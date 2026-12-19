@@ -5,7 +5,7 @@
 
 **Concept & Prototype by Aditi Moudgalya**
 
-This is a readme & a mini PRD.
+This is a readme document & a mini PRD.
 
 ---
 
